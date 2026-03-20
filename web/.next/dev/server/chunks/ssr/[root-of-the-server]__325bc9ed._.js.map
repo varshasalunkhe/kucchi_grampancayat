@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/varsh/Downloads/kuchi/kuchi_grampanchayat/web/pages/_document.js"],"sourcesContent":["import Document, { Html, Head, Main, NextScript } from 'next/document';\r\n\r\nexport default class MyDocument extends Document {\r\n  render() {\r\n    return (\r\n      <Html lang=\"en\">\r\n        <Head>\r\n          <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\r\n        </Head>\r\n        <body>\r\n          <Main />\r\n          <NextScript />\r\n        </body>\r\n      </Html>\r\n    );\r\n  }\r\n}\r\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,MAAM,mBAAmB,2IAAQ;IAC9C,SAAS;QACP,qBACE,qKAAC,wIAAI;YAAC,MAAK;;8BACT,qKAAC,wIAAI;8BACH,cAAA,qKAAC;wBAAK,MAAK;wBAAW,SAAQ;;;;;;;;;;;8BAEhC,qKAAC;;sCACC,qKAAC,wIAAI;;;;;sCACL,qKAAC,8IAAU;;;;;;;;;;;;;;;;;IAInB;AACF"}}]
-}
