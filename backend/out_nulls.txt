@@ -1,0 +1,34 @@
+[
+  {
+    "column_name": "id",
+    "is_nullable": "NO"
+  },
+  {
+    "column_name": "user_id",
+    "is_nullable": "YES"
+  },
+  {
+    "column_name": "document_type",
+    "is_nullable": "YES"
+  },
+  {
+    "column_name": "full_name",
+    "is_nullable": "YES"
+  },
+  {
+    "column_name": "address",
+    "is_nullable": "YES"
+  },
+  {
+    "column_name": "mobile",
+    "is_nullable": "YES"
+  },
+  {
+    "column_name": "status",
+    "is_nullable": "YES"
+  },
+  {
+    "column_name": "created_at",
+    "is_nullable": "YES"
+  }
+]

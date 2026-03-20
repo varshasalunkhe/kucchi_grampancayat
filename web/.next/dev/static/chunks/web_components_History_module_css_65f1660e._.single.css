@@ -1,0 +1,52 @@
+/* [project]/web/components/History.module.css [client] (css) */
+.History-module__IR8J5W__container {
+  background-color: #faf9f6;
+  align-items: center;
+  gap: 4rem;
+  padding: 4rem 0;
+  display: flex;
+}
+
+.History-module__IR8J5W__content {
+  flex: 1;
+}
+
+.History-module__IR8J5W__title {
+  margin-bottom: 2rem;
+  font-size: 2.25rem;
+}
+
+.History-module__IR8J5W__content p {
+  color: #374151;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.History-module__IR8J5W__imageContainer {
+  flex-direction: column;
+  flex: 1;
+  display: flex;
+}
+
+.History-module__IR8J5W__highlightTitle {
+  text-align: left;
+  color: #d35400;
+  margin-bottom: 1.5rem;
+  font-size: 2.25rem;
+}
+
+.History-module__IR8J5W__image {
+  object-fit: cover;
+  border-radius: 12px;
+  width: 100%;
+  box-shadow: 0 10px 25px #0000001a;
+}
+
+@media (max-width: 768px) {
+  .History-module__IR8J5W__container {
+    flex-direction: column-reverse;
+  }
+}
+
+/*# sourceMappingURL=web_components_History_module_css_65f1660e._.single.css.map*/

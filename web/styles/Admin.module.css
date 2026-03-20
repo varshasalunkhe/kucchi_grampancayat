@@ -1,0 +1,249 @@
+.adminLayout {
+  display: flex;
+  min-height: calc(100vh - 70px);
+}
+
+.adminSidebar {
+  width: 260px;
+  background: #f8fafc;
+  border-right: 1px solid #e5e7eb;
+  padding: 2rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sidebarTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 0.75rem;
+}
+
+.sidebarNav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebarLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.sidebarLink:hover {
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.sidebarLinkActive {
+  background: rgba(34, 197, 94, 0.16);
+  border-color: rgba(34, 197, 94, 0.35);
+  color: var(--primary-color);
+}
+
+.sidebarSummary {
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 1rem;
+  background: white;
+  box-shadow: var(--card-shadow);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.65rem;
+}
+
+.summaryLabel {
+  color: #475569;
+  font-weight: 600;
+}
+
+.summaryValue {
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.adminMain {
+  flex: 1;
+  padding: 2.5rem 2.5rem 2.5rem 2rem;
+  background: #f9fafb;
+}
+
+.adminSection {
+  margin-bottom: 2.5rem;
+}
+
+.adminSectionTitle {
+  font-size: 1.7rem;
+  color: var(--primary-color);
+  margin-bottom: 1.25rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 1.75rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  border-radius: 14px;
+  padding: 1.25rem;
+  background: white;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--card-shadow);
+  text-align: center;
+}
+
+.statTitle {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  color: var(--primary-color);
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+  background: white;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.table th,
+.table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.table th {
+  background: #f3f4f6;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btnPrimary {
+  background: var(--primary-color);
+  color: white;
+}
+
+.btnSecondary {
+  background: var(--secondary-color);
+  color: white;
+}
+
+.btnDanger {
+  background: #dc2626;
+  color: white;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.statusBadge {
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.statusOpen {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.statusInProgress {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.statusResolved {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.statusClosed {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 900px) {
+  .adminLayout {
+    flex-direction: column;
+  }
+
+  .adminSidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 1rem;
+  }
+
+  .sidebarNav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .sidebarLink {
+    flex: 1 1 45%;
+  }
+
+  .adminMain {
+    padding: 1.5rem;
+  }
+
+  .table {
+    min-width: 0;
+  }
+}

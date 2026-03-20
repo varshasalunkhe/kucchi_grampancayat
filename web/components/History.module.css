@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding: 4rem 0;
+  background-color: #faf9f6; /* Very light warm background for history */
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-size: 2.25rem;
+  margin-bottom: 2rem;
+}
+
+.content p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #374151;
+  margin-bottom: 1.5rem;
+}
+
+.imageContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.highlightTitle {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+  color: #d35400; /* Warm highlight color for cultural title */
+}
+
+.image {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column-reverse;
+  }
+}

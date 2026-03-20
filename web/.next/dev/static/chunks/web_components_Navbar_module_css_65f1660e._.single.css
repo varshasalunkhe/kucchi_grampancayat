@@ -1,0 +1,212 @@
+/* [project]/web/components/Navbar.module.css [client] (css) */
+.Navbar-module__GyXZXG__navbar {
+  background-color: var(--bg-light);
+  border-bottom: 1px solid var(--border-light);
+  z-index: 100;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  display: flex;
+  position: sticky;
+  top: 0;
+}
+
+.Navbar-module__GyXZXG__logoContainer {
+  align-items: center;
+  gap: .75rem;
+  display: flex;
+}
+
+.Navbar-module__GyXZXG__logoImageContainer {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.Navbar-module__GyXZXG__logoImage {
+  object-fit: cover;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+
+.Navbar-module__GyXZXG__logoText h2 {
+  color: var(--primary-color);
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.Navbar-module__GyXZXG__logoText p {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: .75rem;
+}
+
+.Navbar-module__GyXZXG__links {
+  gap: 1.5rem;
+  display: flex;
+}
+
+.Navbar-module__GyXZXG__links a {
+  color: var(--text-dark);
+  font-size: .9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color .2s;
+}
+
+.Navbar-module__GyXZXG__links a:hover {
+  color: var(--primary-color);
+}
+
+.Navbar-module__GyXZXG__loginBtn {
+  background-color: var(--secondary-color);
+  text-align: center;
+  border-radius: 6px;
+  align-items: center;
+  margin-left: .5rem;
+  padding: .5rem 1.25rem;
+  font-weight: 600;
+  transition: opacity .2s;
+  display: inline-flex;
+  color: #fff !important;
+}
+
+.Navbar-module__GyXZXG__loginBtn:hover {
+  opacity: .9;
+  background-color: var(--secondary-color) !important;
+}
+
+.Navbar-module__GyXZXG__logoutBtn {
+  text-align: center;
+  background-color: #ef4444;
+  border-radius: 6px;
+  align-items: center;
+  margin-left: .5rem;
+  padding: .5rem 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity .2s;
+  display: inline-flex;
+  color: #fff !important;
+}
+
+.Navbar-module__GyXZXG__logoutBtn:hover {
+  opacity: .9;
+  background-color: #dc2626 !important;
+}
+
+.Navbar-module__GyXZXG__menuToggle {
+  cursor: pointer;
+  background: none;
+  border: none;
+  margin-left: 1rem;
+  padding: .25rem;
+  display: none;
+}
+
+.Navbar-module__GyXZXG__burger {
+  background: var(--text-dark);
+  width: 24px;
+  height: 2px;
+  transition: transform .2s;
+  display: block;
+  position: relative;
+}
+
+.Navbar-module__GyXZXG__burger:before, .Navbar-module__GyXZXG__burger:after {
+  content: "";
+  background: var(--text-dark);
+  width: 24px;
+  height: 2px;
+  transition: transform .2s;
+  position: absolute;
+  left: 0;
+}
+
+.Navbar-module__GyXZXG__burger:before {
+  top: -7px;
+}
+
+.Navbar-module__GyXZXG__burger:after {
+  top: 7px;
+}
+
+.Navbar-module__GyXZXG__menuToggle[aria-expanded="true"] .Navbar-module__GyXZXG__burger {
+  transform: rotate(45deg);
+}
+
+.Navbar-module__GyXZXG__menuToggle[aria-expanded="true"] .Navbar-module__GyXZXG__burger:before {
+  transform: rotate(90deg)translateX(-9px);
+}
+
+.Navbar-module__GyXZXG__menuToggle[aria-expanded="true"] .Navbar-module__GyXZXG__burger:after {
+  transform: rotate(90deg)translateX(9px);
+}
+
+.Navbar-module__GyXZXG__links {
+  align-items: center;
+}
+
+.Navbar-module__GyXZXG__overlay {
+  z-index: 90;
+  opacity: 0;
+  background: #0006;
+  transition: opacity .2s;
+  position: fixed;
+  inset: 0;
+}
+
+@media (max-width: 850px) {
+  .Navbar-module__GyXZXG__navbar {
+    padding: .75rem 1.25rem;
+  }
+
+  .Navbar-module__GyXZXG__links {
+    background: var(--bg-light);
+    border-left: 1px solid var(--border-light);
+    z-index: 95;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 260px;
+    height: 100vh;
+    padding: 4rem 1.25rem 1.5rem;
+    transition: transform .25s;
+    position: fixed;
+    top: 0;
+    right: 0;
+    overflow-y: auto;
+    transform: translateX(100%);
+  }
+
+  .Navbar-module__GyXZXG__links.Navbar-module__GyXZXG__open {
+    transform: translateX(0);
+  }
+
+  .Navbar-module__GyXZXG__links a {
+    border-bottom: 1px solid #00000014;
+    padding: .65rem 0;
+    display: block;
+  }
+
+  .Navbar-module__GyXZXG__links a:last-child {
+    border-bottom: none;
+  }
+
+  .Navbar-module__GyXZXG__menuToggle {
+    justify-content: center;
+    align-items: center;
+    display: inline-flex;
+  }
+
+  .Navbar-module__GyXZXG__logoText {
+    display: none;
+  }
+
+  .Navbar-module__GyXZXG__overlay {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=web_components_Navbar_module_css_65f1660e._.single.css.map*/

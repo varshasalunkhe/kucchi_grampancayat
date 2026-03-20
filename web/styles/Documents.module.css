@@ -1,0 +1,710 @@
+.introSection {
+  background-color: #f7f6f1; /* Light warm beige from screenshot */
+  width: 100%;
+}
+
+.pageTitle {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.pageSubtitle {
+  font-size: 1.1rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.infoContainer {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.infoContent {
+  flex: 1;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.text {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.alertCard {
+  background-color: #fffaf0; /* Light orange/yellow tinge */
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-top: 2rem;
+}
+
+.alertIcon {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #ea580c;
+  border: 2px solid #ea580c;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alertText {
+  font-size: 0.95rem;
+  color: #7c2d12;
+  line-height: 1.5;
+}
+
+.imageContainer {
+  flex: 1;
+}
+
+.imageWrapper {
+  background-color: #ecfdf5; /* Pale green behind the image */
+  border-radius: 16px;
+  padding: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.certImage {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.centeredTitle {
+  text-align: center;
+  font-size: 2.25rem;
+  color: var(--primary-color);
+  margin-bottom: 3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.docCard {
+  background-color: white;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.docCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px -5px rgba(0,0,0,0.08);
+  border-color: #cbd5e1;
+}
+
+.docHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.docTitle {
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  line-height: 1.3;
+  padding-right: 1rem;
+}
+
+.docIcon {
+  color: #1f2937;
+  flex-shrink: 0;
+}
+
+.docDesc {
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.statLine {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.statIcon {
+  color: #1f2937;
+  margin-top: 0.1rem;
+}
+
+.statLabel {
+  display: block;
+  font-size: 0.85rem;
+  color: #1f2937;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.statValue {
+  display: block;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.requiredSection {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.requiredTitle {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-bottom: 0.75rem;
+}
+
+.requiredList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.requiredList li {
+  font-size: 0.85rem;
+  color: #4b5563;
+  position: relative;
+  padding-left: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.requiredList li::before {
+  content: '•';
+  color: var(--secondary-color); /* Orange bullet */
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .infoContainer {
+    flex-direction: column;
+  }
+}
+
+/* Forms Grid */
+.formsGrid {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding-bottom: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .formsGrid {
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    overflow-x: visible;
+  }
+}
+
+.formCard {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+  min-width: 320px;
+}
+
+.formTitle {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.formDesc {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.inputGroup label span {
+  color: #ea580c;
+}
+
+.inputGroup input {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background-color: #f9fafb;
+}
+
+.inputGroup input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background-color: white;
+}
+
+.submitBtn {
+  margin-top: 1rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.submitBtn:hover {
+  opacity: 0.9;
+}
+
+/* FAQ */
+.faqContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faqItem {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+  transition: all 0.3s ease;
+}
+
+.faqQuestion {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+.faqIcon {
+  transition: transform 0.3s ease;
+}
+
+.faqItem:hover .faqIcon {
+  transform: rotate(180deg);
+}
+
+.faqAnswer {
+  padding: 0 2rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.faqItem:hover .faqAnswer {
+  padding-bottom: 1.5rem;
+  max-height: 300px;
+  opacity: 1;
+}
+
+/* Certificate Mockup */
+.certificateMockup {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.certInner {
+  border: 4px solid #16a34a;
+  padding: 4px;
+}
+
+.certInner2 {
+  border: 1px solid #16a34a;
+  padding: 3rem;
+  position: relative;
+}
+
+.certHeader {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.certLogo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #1e3a8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1e3a8a;
+  font-weight: bold;
+  font-size: 0.7rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.certTitles {
+  flex: 1;
+  text-align: center;
+}
+
+.certTitles h1 {
+  color: #16a34a;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.orangeBar {
+  background-color: #f59e0b;
+  color: white;
+  padding: 0.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.certMainTitle {
+  text-align: center;
+  color: #274f2b;
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.certDisclaimer {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  font-size: 0.9rem;
+  margin-bottom: 3rem;
+}
+
+.certText {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+
+.certFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3rem;
+  row-gap: 2rem;
+  margin-bottom: 2rem;
+  background-color: #f9fafb;
+  padding: 2.5rem;
+  border-radius: 8px;
+}
+
+.certField {
+  display: flex;
+  flex-direction: column;
+}
+
+.certLabel {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+.certLine {
+  border-bottom: 1px dashed #9ca3af;
+  height: 20px;
+}
+
+.certFooterLine {
+  border-top: 2px solid #16a34a;
+  margin: 3rem 0;
+}
+
+.certSignatures {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.certSealContainer, .certSignContainer, .certDateContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sealLabel, .dateLabel {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.sealCircle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px dashed #84cc16; /* Light green/yellow for seal */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 0.75rem;
+  text-align: center;
+  background-color: #f0fdf4;
+}
+
+.signatureScript {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 2rem;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.certSignContainer strong {
+  font-size: 0.9rem;
+  color: #1f2937;
+}
+
+.certSignContainer span {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.dateUnderline {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.dateFormat {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.verificationBox {
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 3rem auto 0 auto;
+}
+
+.verTitle {
+  color: #ea580c;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .certHeader {
+    flex-direction: column;
+  }
+  .certFields {
+    grid-template-columns: 1fr;
+  }
+  .certSignatures {
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+  }
+}
+
+.verifDetailsBox {
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 8px;
+  padding: 2.5rem;
+  max-width: 900px;
+  margin: 3rem auto 0 auto;
+}
+.verifDetailsTitle {
+  color: #ea580c;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  margin-top: 0;
+}
+.verifGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.verifRow {
+  font-size: 0.95rem;
+  color: #374151;
+}
+.verifRow strong {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.authCardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 2rem auto;
+}
+.authCard {
+  background-color: white;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+  display: flex;
+  gap: 1rem;
+}
+.authCardIcon {
+  color: #ea580c;
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+.authCardContent h4 {
+  color: #1f2937;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  margin-top: 0;
+}
+.authCardContent p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.howToVerifyBox {
+  background-color: #e5ebe7;
+  border-radius: 8px;
+  padding: 2.5rem 3rem;
+  max-width: 900px;
+  margin: 3rem auto;
+}
+.howToVerifyTitle {
+  color: #274f2b;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  margin-top: 0;
+}
+.howToVerifyList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.howToVerifyItem {
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+.needMoreHelp {
+  text-align: center;
+  margin: 5rem auto 3rem auto;
+}
+.needHelpTitle {
+  color: #274f2b;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  margin-top: 0;
+}
+.needHelpDesc {
+  color: #4b5563;
+  margin-bottom: 2rem;
+}
+.needHelpActions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.btnPrimary {
+  background-color: #274f2b;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  transition: opacity 0.2s;
+}
+.btnPrimary:hover {
+  opacity: 0.9;
+}
+.btnSecondary {
+  background-color: #ea580c;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  transition: opacity 0.2s;
+}
+.btnSecondary:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,29 @@
+{
+  "name": "KuchiGrampanchayat",
+  "displayName": "कुची ग्रामपंचायत",
+  "expo": {
+    "name": "KuchiGrampanchayat",
+    "slug": "kuchi-grampanchayat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.namrata.kuchigrampanchayat"
+    },
+    "android": {
+      "package": "com.namrata.kuchigrampanchayat",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F172A"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

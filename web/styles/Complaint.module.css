@@ -1,0 +1,125 @@
+.pageWrapper {
+  padding: 4rem 2rem 6rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pageHeader {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.pageTitle {
+  font-size: 2.4rem;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.pageSubtitle {
+  font-size: 1.05rem;
+  color: #4b5563;
+  line-height: 1.6;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+  padding: 2.5rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.formGroup label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.formGroup input,
+.formGroup textarea {
+  padding: 0.95rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: #f9fafb;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(39, 79, 43, 0.12);
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 160px;
+}
+
+.submitBtn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+  width: 100%;
+  max-width: 320px;
+  margin-top: 1rem;
+}
+
+.submitBtn:hover {
+  opacity: 0.95;
+}
+
+.submitBtn:active {
+  transform: scale(0.98);
+}
+
+.infoBox {
+  margin-top: 2rem;
+  background: #f0fdf4;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  padding: 1.75rem;
+  color: #065f46;
+}
+
+.infoBox strong {
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .pageWrapper {
+    padding: 3rem 1.5rem 4rem;
+  }
+
+  .pageTitle {
+    font-size: 2.1rem;
+  }
+
+  .card {
+    padding: 2rem;
+  }
+
+  .submitBtn {
+    max-width: 100%;
+  }
+}
